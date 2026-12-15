@@ -34,6 +34,10 @@ Repositorio centralizado para documentar, estructurar y rastrear mi progreso tec
 * **[Proyecto 01 - Gestor academico](./2026-1%20-%20Estructura%20de%20Datos/proyecto-01/):** Sistema Java con listas, pilas, colas y calculos de calificaciones - *Completado*
 * **[Proyecto 02 - Agenda de contactos](./2026-1%20-%20Estructura%20de%20Datos/proyecto-02/):** Agenda Java con busqueda por prefijo, heap y ordenamiento - *Completado*
 
+#### [2026-1 - Procesamiento Masivo de Datos](./2026-1%20-%20Procesamiento%20Masivo%20de%20Datos/)
+
+* **[Examen 02 - A Tiempo](./2026-1%20-%20Procesamiento%20Masivo%20de%20Datos/examen-02/):** Sistema de alerta temprana con Kafka, Spark Streaming, MLlib, HDFS y mapa 3D - *Completado*
+
 ---
 
 Este portafolio es un recurso vivo en constante actualizacion.
