@@ -13,4 +13,4 @@ Aplicacion Java para administrar una agenda de contactos desde consola, con carg
 
 ## Repositorio oficial
 
-[juanferp912/ProyEDDJfAj](https://github.com/juanferp912/ProyEDDJfAj)
+[juanferp912uees/ProyEDDJfAj](https://github.com/juanferp912uees/ProyEDDJfAj)

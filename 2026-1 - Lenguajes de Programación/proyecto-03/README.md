@@ -28,6 +28,6 @@ El proyecto consiste en una experiencia jugable con menu principal y dos niveles
 
 ---
 
-Repositorio oficial: [ProyectoSharkJFP_JAM](https://github.com/juanferp912/ProyectoSharkJFP_JAM)
+Repositorio oficial: [ProyectoSharkJFP_JAM](https://github.com/juanferp912uees/ProyectoSharkJFP_JAM)
 
 *Nota: este proyecto corresponde al Proyecto 03 de la materia de Lenguajes de Programacion (Periodo 2026-1).*

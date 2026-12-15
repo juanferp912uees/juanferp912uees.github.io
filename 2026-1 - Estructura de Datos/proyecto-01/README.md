@@ -13,4 +13,4 @@ Aplicacion Java que modela un curso completo con estudiantes, actividades, entre
 
 ## Repositorio oficial
 
-[juanferp912/ProyectoEstructura](https://github.com/juanferp912/ProyectoEstructura)
+[juanferp912uees/ProyectoEstructura](https://github.com/juanferp912uees/ProyectoEstructura)

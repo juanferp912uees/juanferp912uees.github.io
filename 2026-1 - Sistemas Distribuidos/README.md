@@ -8,7 +8,7 @@ Indice de proyectos de la materia de Sistemas Distribuidos correspondientes al p
 
 * **Descripcion:** Sistema de gestion automatizado para control de inventarios, costos y proyecciones de demanda gastronomica mediante n8n, PostgreSQL, Mistral AI y Docker.
 * **Documentacion tecnica:** [Ver detalles del proyecto](./proyecto-01/)
-* **Repositorio oficial externo:** [juanferp912/proyectoDistribuidos](https://github.com/juanferp912/proyectoDistribuidos)
+* **Repositorio oficial externo:** [juanferp912uees/proyectoDistribuidos](https://github.com/juanferp912uees/proyectoDistribuidos)
 
 ## Proyecto 02 - ARGUS
 
