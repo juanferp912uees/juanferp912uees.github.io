@@ -38,6 +38,10 @@ Repositorio centralizado para documentar, estructurar y rastrear mi progreso tec
 
 * **[Examen 02 - A Tiempo](./2026-1%20-%20Procesamiento%20Masivo%20de%20Datos/examen-02/):** Sistema de alerta temprana con Kafka, Spark Streaming, MLlib, HDFS y mapa 3D - *Completado*
 
+#### [2026-1 - Desarrollo de Aplicaciones Web](./2026-1%20-%20Desarrollo%20de%20Aplicaciones%20Web/)
+
+* **[Proyecto - SPARE](./2026-1%20-%20Desarrollo%20de%20Aplicaciones%20Web/proyecto-01/):** Sistema de Planificacion Academica y Reservas de Espacios - *Completado*
+
 ---
 
 Este portafolio es un recurso vivo en constante actualizacion.
